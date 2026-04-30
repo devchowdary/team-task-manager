@@ -1,0 +1,20 @@
+---
+pid: 9140
+cwd: "C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\\apps\\api"
+command: "cd \"C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\\apps\\api\"; npm i express cors dotenv jsonwebtoken bcrypt zod @prisma/client"
+started_at: 2026-04-30T14:26:45.106Z
+running_for_ms: 40629    
+---
+
+added 87 packages, and audited 88 packages in 27s
+
+26 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+---
+exit_code: 0
+elapsed_ms: 43623
+ended_at: 2026-04-30T14:27:28.729Z
+---

@@ -1,0 +1,38 @@
+---
+pid: 24808
+cwd: "C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\\apps\\api"
+command: "cd \"C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\"; npm run dev"
+started_at: 2026-04-30T16:18:42.362Z
+running_for_ms: 235351   
+---
+
+> team-task-manager@1.0.0 dev
+> concurrently -n api,web -c blue,green "npm run dev -w apps/api" "npm run dev -w apps/web"
+
+[api] 
+[api] > api@1.0.0 dev
+[api] > ts-node-dev --respawn --transpile-only src/index.ts
+[api] 
+[web] 
+[web] > web@0.0.0 dev
+[web] > vite
+[web] 
+[api] [INFO] 21:48:44 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 6.0.3)
+[web] Port 5173 is in use, trying another one...
+[web] Port 5174 is in use, trying another one...
+[web] Port 5175 is in use, trying another one...
+[web] Port 5176 is in use, trying another one...
+[web] 
+[web]   VITE v5.4.21  ready in 516 ms
+[web] 
+[web]   ➜  Local:   http://localhost:5177/
+[web]   ➜  Network: use --host to expose
+[api] API listening on :8080
+[api] [INFO] 21:51:49 Restarting: C:\Users\madal\.cursor\projects\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\apps\api\src\index.ts has been modified
+[api] API listening on :8080
+
+---
+exit_code: 4294967295
+elapsed_ms: 239728
+ended_at: 2026-04-30T16:22:42.090Z
+---

@@ -1,0 +1,23 @@
+---
+pid: 27632
+cwd: "C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\\apps\\api"
+command: "cd \"C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\\apps\\api\"; npm i -D typescript ts-node-dev prisma @types/express @types/cors @types/jsonwebtoken @types/bcrypt @types/node"
+started_at: 2026-04-30T14:27:28.117Z
+running_for_ms: 39974    
+---
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 108 packages, and audited 196 packages in 31s
+
+39 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+---
+exit_code: 0
+elapsed_ms: 40286
+ended_at: 2026-04-30T14:28:08.403Z
+---

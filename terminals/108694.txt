@@ -1,0 +1,46 @@
+---
+pid: 11744
+cwd: "C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782"
+command: "docker run -d --name ttm-postgres -e POSTGRES_USER=ttm -e POSTGRES_PASSWORD=ttm -e POSTGRES_DB=ttm -p 5432:5432 postgres:16"
+started_at: 2026-04-30T16:10:12.542Z
+running_for_ms: 61830    
+---
+Unable to find image 'postgres:16' locally
+16: Pulling from library/postgres
+cef33b0ec231: Pulling fs layer
+102496efe6c1: Pulling fs layer
+8e80c373fbad: Pulling fs layer
+a13375e48b67: Pulling fs layer
+2952c21578f5: Pulling fs layer
+9ebf6f2e52f3: Pulling fs layer
+decd178ddeb0: Pulling fs layer
+d65fa596db1b: Pulling fs layer
+a88738cb3441: Pulling fs layer
+3531af2bc2a9: Pulling fs layer
+3326b6522e5b: Pulling fs layer
+9e42eccf4bc0: Pulling fs layer
+f2aef946c609: Pulling fs layer
+3618b5f7b5bc: Pulling fs layer
+9ebf6f2e52f3: Download complete
+a13375e48b67: Download complete
+d65fa596db1b: Download complete
+a88738cb3441: Download complete
+3326b6522e5b: Download complete
+cef33b0ec231: Download complete
+3618b5f7b5bc: Download complete
+9e42eccf4bc0: Download complete
+decd178ddeb0: Download complete
+f2aef946c609: Download complete
+2952c21578f5: Download complete
+102496efe6c1: Download complete
+3531af2bc2a9: Download complete
+8e80c373fbad: Download complete
+Digest: sha256:71e27bf60b70bded003791b5573f8b808365613f341df20ffcf0c1ed7bc13ddf
+Status: Downloaded newer image for postgres:16
+5cc27d586cea1318d32b8535bc6680c3b13687fa48bfa5880cc554c00db43910
+
+---
+exit_code: 0
+elapsed_ms: 62228
+ended_at: 2026-04-30T16:11:14.770Z
+---

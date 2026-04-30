@@ -1,0 +1,32 @@
+---
+pid: 25756
+cwd: "C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782"
+command: "cd \"C:\\Users\\madal\\.cursor\\projects\\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\"; npm create vite@latest apps/web -- --template react-ts"
+started_at: 2026-04-30T14:25:47.257Z
+running_for_ms: 33673    
+---
+npm warn exec The following package was not found and will be installed: create-vite@9.0.6
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'create-vite@9.0.6',
+npm warn EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+npm warn EBADENGINE   current: { node: 'v20.16.0', npm: '10.9.2' }
+npm warn EBADENGINE }
+
+> c-users-madal-appdata-local-temp-37468854-09de-486d-a211-f025f1fcf782@1.0.0 npx
+> create-vite apps/web --template react-ts
+
+|
+o  Scaffolding project in C:\Users\madal\.cursor\projects\C-Users-madal-AppData-Local-Temp-37468854-09de-486d-a211-f025f1fcf782\apps\web...
+|
+—  Done. Now run:
+
+  cd apps\web
+  npm install
+  npm run dev
+
+
+---
+exit_code: 0
+elapsed_ms: 37138
+ended_at: 2026-04-30T14:26:24.395Z
+---
